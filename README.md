@@ -83,3 +83,13 @@ Restart the agent; it is matched automatically by the skill's `description` (ski
 | urban | BLOC | アーバン・グラフィック | 20–35代、都市生活者 | [design.furniture-urban.riumu.net](https://design.furniture-urban.riumu.net/) |
 
 同一カテゴリ（家具）でも、ペルソナが変われば構造・美学・UIパターンがどれだけ変わるかを探る研究です。
+
+## ライセンス
+
+© 2026 torifo. All rights reserved.
+
+無断での利用・改変・再配布はできません。
+
+同梱の `SKILL.md` を手元のエージェントに読ませて、デザインの参考にすることはできます。
+
+写真は Unsplash のもので、[Unsplash License](https://unsplash.com/license) に従います。
